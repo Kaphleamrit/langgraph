@@ -1,0 +1,8 @@
+{
+    "graphs": {
+        "basic_graph": "./basic.py:graph"
+    },
+    "dependencies": [
+        "."
+    ]
+}

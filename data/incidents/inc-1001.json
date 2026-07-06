@@ -1,0 +1,13 @@
+{
+  "incident_id": "INC-1001",
+  "title": "Checkout failures after payments-api deployment",
+  "description": "Users report checkout failures, HTTP 500s, high latency, and database connection timeouts.",
+  "service_name": "payments-api",
+  "environment": "production",
+  "severity_hint": "SEV2",
+  "reported_at": "2026-07-05T16:00:00Z",
+  "reported_by": "demo-user",
+  "customer_impact": "Customers cannot reliably complete checkout.",
+  "recent_change_ids": ["CHG-441"]
+}
+

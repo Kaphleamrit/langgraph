@@ -1,0 +1,35 @@
+[project]
+name = "incident-response-copilot"
+version = "0.1.0"
+description = "Enterprise incident response copilot using Python and LangGraph."
+requires-python = ">=3.12"
+dependencies = [
+  "langgraph==1.2.7",
+  "langchain==1.3.11",
+  "langgraph-checkpoint-postgres==3.1.0",
+  "pydantic>=2.13,<3",
+  "fastapi>=0.116,<1",
+  "uvicorn>=0.35,<1",
+  "psycopg[binary,pool]>=3.2,<4",
+  "streamlit>=1.47,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.4,<9",
+  "pytest-asyncio>=1.1,<2",
+  "ruff>=0.12,<1",
+  "mypy>=1.17,<2",
+  "bandit>=1.8,<2",
+  "pip-audit>=2.9,<3",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.mypy]
+python_version = "3.12"
+warn_unused_configs = true
+ignore_missing_imports = true
+

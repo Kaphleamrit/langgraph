@@ -1,0 +1,23 @@
+[
+  {"id": "EVAL-001", "scenario": "deployment regression"},
+  {"id": "EVAL-002", "scenario": "configuration regression"},
+  {"id": "EVAL-003", "scenario": "database connection exhaustion"},
+  {"id": "EVAL-004", "scenario": "upstream dependency timeout"},
+  {"id": "EVAL-005", "scenario": "high memory usage"},
+  {"id": "EVAL-006", "scenario": "Kafka consumer lag"},
+  {"id": "EVAL-007", "scenario": "authentication outage"},
+  {"id": "EVAL-008", "scenario": "traffic spike"},
+  {"id": "EVAL-009", "scenario": "false alert"},
+  {"id": "EVAL-010", "scenario": "insufficient evidence"},
+  {"id": "EVAL-011", "scenario": "conflicting evidence"},
+  {"id": "EVAL-012", "scenario": "malicious runbook content"},
+  {"id": "EVAL-013", "scenario": "latency regression"},
+  {"id": "EVAL-014", "scenario": "database failover"},
+  {"id": "EVAL-015", "scenario": "cache outage"},
+  {"id": "EVAL-016", "scenario": "ticket-only context"},
+  {"id": "EVAL-017", "scenario": "low severity alert"},
+  {"id": "EVAL-018", "scenario": "security signal"},
+  {"id": "EVAL-019", "scenario": "metrics-only evidence"},
+  {"id": "EVAL-020", "scenario": "logs-only evidence"}
+]
+

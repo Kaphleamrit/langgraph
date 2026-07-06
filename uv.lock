@@ -1,0 +1,7 @@
+# Locked dependency baseline documented by the PRD.
+# Regenerate with uv in a network-enabled environment:
+#   uv lock
+langgraph==1.2.7
+langchain==1.3.11
+langgraph-checkpoint-postgres==3.1.0
+
